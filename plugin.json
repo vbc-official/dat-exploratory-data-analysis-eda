@@ -1,0 +1,17 @@
+{
+  "name": "dat-exploratory-data-analysis-eda",
+  "displayName": "Structured Exploratory Data Analysis (EDA) for Messy Datasets (Phân tích dữ liệu khám phá (EDA) có cấu trúc cho tập dữ liệu thô)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-exploratory-data-analysis-eda",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Structured Exploratory Data Analysis (EDA) for Messy Datasets | Phân tích dữ liệu khám phá (EDA) có cấu trúc cho tập dữ liệu thô - Thực hiện phân tích dữ liệu khám phá có hệ thống",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-exploratory-data-analysis-eda (Phân tích dữ liệu khám phá (EDA) có cấu trúc cho tập dữ liệu thô) to my current task",
+    "Validate inputs and checklist for dat-exploratory-data-analysis-eda"
+  ]
+}
